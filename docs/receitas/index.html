@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>50 Receitas Saudáveis</title>
+<meta name="description" content="E-book com 50 receitas simples para o dia a dia: cafés da manhã, almoços, saladas, lanches e sobremesas leves. Acesso imediato em PDF.">
+<meta property="og:title" content="50 Receitas Saudáveis">
+<meta property="og:description" content="50 receitas simples para o dia a dia, com ingredientes fáceis de achar. Acesso imediato em PDF.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#C4423C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C4423C'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='900' font-size='32' text-anchor='middle' fill='%23fff'%3E50%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --orange: #F47B20;
+  --orange-d: #D9650F;
+  --red: #C4423C;
+  --red-d: #A8332E;
+  --cream: #FFF6EC;
+  --sand: #FBE3CF;
+  --ink: #2B2420;
+  --muted: #6B5E56;
+  --line: #EBD3BF;
+  --white: #FFFFFF;
+  --green: #2F7D4F;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: 84px;
+}
+h1, h2, h3 { font-family: 'Bricolage Grotesque', 'Nunito Sans', system-ui, sans-serif; line-height: 1.1; margin: 0; letter-spacing: -0.02em; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+.wrap { width: 100%; max-width: 560px; margin: 0 auto; padding: 0 20px; }
+section { padding: 44px 0; }
+.eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--red); margin: 0 0 10px; }
+h2 { font-size: clamp(1.55rem, 6.4vw, 2rem); font-weight: 800; color: var(--ink); }
+.lead { color: var(--muted); margin: 12px 0 0; }
+
+/* HERO */
+.hero { background: linear-gradient(160deg, var(--orange) 0%, var(--red) 100%); color: var(--white); padding: 34px 0 48px; position: relative; overflow: hidden; }
+.hero::after { content: ''; position: absolute; left: -10%; right: -10%; bottom: -1px; height: 34px; background: var(--cream); clip-path: polygon(0 100%, 100% 100%, 100% 0, 0 70%); }
+.hero .wrap { display: grid; gap: 26px; justify-items: center; text-align: center; }
+.cover { width: 196px; border-radius: 6px 10px 10px 6px; box-shadow: 0 22px 40px -12px rgba(60,10,5,.55), 0 4px 0 rgba(0,0,0,.08); transform: rotate(-3deg); border: 3px solid rgba(255,255,255,.9); background: #fff; }
+.hero .tag { display: inline-block; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 5px 14px; font-size: .82rem; font-weight: 700; }
+.hero h1 { font-size: clamp(2rem, 9.4vw, 2.9rem); font-weight: 800; }
+.hero h1 em { font-style: normal; display: block; font-size: .56em; font-weight: 700; opacity: .95; margin-top: 8px; letter-spacing: -0.01em; }
+.hero p.sub { margin: 0; max-width: 34ch; font-size: 1.05rem; opacity: .96; }
+
+/* BUTTONS */
+.btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 380px; background: var(--white); color: var(--red-d); font-weight: 800; font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.15rem; text-decoration: none; padding: 16px 22px; border-radius: 14px; box-shadow: 0 5px 0 rgba(90,20,10,.35); transition: transform .12s ease, box-shadow .12s ease; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 rgba(90,20,10,.35); }
+.btn:active { transform: translateY(5px); box-shadow: 0 0 0 rgba(90,20,10,.35); }
+.btn:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.btn.solid { background: var(--red); color: #fff; box-shadow: 0 5px 0 var(--red-d); }
+.btn.solid:hover { box-shadow: 0 3px 0 var(--red-d); }
+.btn.solid:active { box-shadow: 0 0 0 var(--red-d); }
+.hint { margin: 0; font-size: .86rem; opacity: .92; }
+
+/* QUICK FACTS */
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.facts li { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 14px 8px; text-align: center; }
+.facts b { display: block; font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.7rem; color: var(--red); line-height: 1; }
+.facts span { font-size: .8rem; color: var(--muted); font-weight: 600; display: block; margin-top: 4px; }
+
+/* CONTENT */
+.cats { display: grid; gap: 12px; margin-top: 22px; }
+.cat { display: grid; grid-template-columns: 52px 1fr; gap: 14px; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+.cat .num { width: 52px; height: 52px; border-radius: 14px; background: var(--sand); color: var(--red); font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.5rem; display: grid; place-items: center; }
+.cat h3 { font-size: 1.05rem; font-weight: 700; }
+.cat p { margin: 3px 0 0; font-size: .92rem; color: var(--muted); line-height: 1.4; }
+
+/* SAMPLE */
+.sample { background: var(--sand); }
+.recipe { background: var(--white); border-radius: 18px; border: 1px solid var(--line); margin-top: 20px; overflow: hidden; box-shadow: 0 10px 24px -14px rgba(120,50,20,.4); }
+.recipe header { padding: 18px 18px 12px; border-bottom: 3px solid var(--orange); }
+.recipe header small { color: var(--red); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .72rem; }
+.recipe h3 { font-size: 1.3rem; margin-top: 4px; color: var(--red); }
+.recipe .meta { margin: 6px 0 0; font-size: .86rem; color: var(--muted); }
+.recipe .body { padding: 6px 18px 18px; }
+.recipe h4 { margin: 14px 0 6px; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--orange-d); font-family: 'Nunito Sans', sans-serif; }
+.recipe ul, .recipe ol { margin: 0; padding-left: 20px; }
+.recipe li { margin: 3px 0; }
+.recipe .tip { margin-top: 14px; background: var(--cream); border-left: 4px solid var(--orange); border-radius: 4px 10px 10px 4px; padding: 10px 12px; font-size: .92rem; font-style: italic; }
+
+/* BONUS */
+.bonus { display: grid; gap: 10px; margin: 22px 0 0; padding: 0; list-style: none; }
+.bonus li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; align-items: start; background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.bonus svg { margin-top: 2px; }
+.bonus b { display: block; font-size: 1rem; }
+.bonus span { font-size: .9rem; color: var(--muted); }
+
+/* OFFER */
+.offer { background: linear-gradient(160deg, var(--red) 0%, var(--red-d) 100%); color: #fff; text-align: center; border-radius: 26px; padding: 32px 22px 30px; margin-top: 4px; box-shadow: 0 22px 36px -18px rgba(90,20,10,.6); }
+.offer .eyebrow { color: #FFD9B8; }
+.offer h2 { color: #fff; }
+.price { margin: 18px 0 4px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 3.4rem; line-height: 1; letter-spacing: -0.03em; }
+.price small { font-size: 1.1rem; font-weight: 700; vertical-align: .9em; margin-right: 4px; }
+.offer .once { margin: 0 0 20px; opacity: .92; font-size: .95rem; }
+.offer ul { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 8px; text-align: left; max-width: 300px; margin-left: auto; margin-right: auto; }
+.offer li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; font-size: .96rem; }
+.offer .btn { margin: 0 auto; }
+.pay { margin: 16px 0 0; font-size: .85rem; opacity: .92; }
+
+/* GUARANTEE */
+.guarantee { display: grid; grid-template-columns: 56px 1fr; gap: 16px; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+.seal { width: 56px; height: 56px; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.5rem; line-height: 1; text-align: center; }
+.guarantee h3 { font-size: 1.1rem; }
+.guarantee p { margin: 4px 0 0; font-size: .92rem; color: var(--muted); }
+
+/* FAQ */
+details { background: var(--white); border: 1px solid var(--line); border-radius: 14px; margin-top: 10px; }
+summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 16px; font-weight: 700; border-radius: 14px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: '+'; font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.5rem; line-height: 1; color: var(--red); transition: transform .2s ease; flex: none; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { margin: 0; padding: 0 16px 16px; color: var(--muted); font-size: .96rem; }
+
+/* FOOTER */
+footer { padding: 8px 0 34px; text-align: center; font-size: .82rem; color: var(--muted); }
+footer p { margin: 0 auto 8px; max-width: 46ch; }
+
+/* STICKY CTA */
+.sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: rgba(255,246,236,.96); backdrop-filter: blur(6px); border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); transform: translateY(110%); transition: transform .25s ease; }
+.sticky.show { transform: none; }
+.sticky .row { max-width: 560px; margin: 0 auto; display: flex; align-items: center; gap: 12px; }
+.sticky .p { line-height: 1.1; flex: none; }
+.sticky .p b { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.35rem; color: var(--red); display: block; }
+.sticky .p span { font-size: .72rem; color: var(--muted); font-weight: 600; }
+.sticky .btn { max-width: none; flex: 1; padding: 13px 16px; font-size: 1.02rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .sticky, summary::after { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="cover" src="capa.webp" width="196" height="306" alt="Capa do e-book 50 Receitas Saudáveis">
+    <span class="tag">E-book em PDF · acesso imediato</span>
+    <h1>50 receitas saudáveis<em>para você começar hoje um novo estilo de vida</em></h1>
+    <p class="sub">Receitas simples, com ingredientes de mercado e passo a passo direto, para sair do &ldquo;o que eu faço hoje?&rdquo;.</p>
+    <a class="btn" href="#CHECKOUT_URL" data-checkout rel="noopener">Quero as 50 receitas</a>
+    <p class="hint">R$ 19,90 · pagamento único · garantia de 7 dias</p>
+  </div>
+</header>
+
+<main>
+
+  <section style="padding-top: 8px;">
+    <div class="wrap">
+      <ul class="facts" aria-label="Resumo do e-book">
+        <li><b>50</b><span>receitas</span></li>
+        <li><b>51</b><span>páginas em PDF</span></li>
+        <li><b>3</b><span>bônus</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="conteudo">
+    <div class="wrap">
+      <p class="eyebrow">O que tem dentro</p>
+      <h2>Do café da manhã à sobremesa</h2>
+      <p class="lead">Cinco partes para você escolher a receita que combina com o seu dia.</p>
+      <div class="cats">
+        <div class="cat"><div class="num">10</div><div><h3>Cafés da manhã</h3><p>Overnight oats, panqueca de banana, tapioca, muffins de ovo, bowls e mais.</p></div></div>
+        <div class="cat"><div class="num">16</div><div><h3>Almoços e jantares</h3><p>Frango, peixe, carne, sopas, risoto, moqueca e opções vegetarianas.</p></div></div>
+        <div class="cat"><div class="num">8</div><div><h3>Saladas e bowls</h3><p>Saladas completas e bowls com molhos caseiros simples.</p></div></div>
+        <div class="cat"><div class="num">9</div><div><h3>Lanches e snacks</h3><p>Homus, chips assados, barrinhas, granola, mini pizza e sanduíche natural.</p></div></div>
+        <div class="cat"><div class="num">7</div><div><h3>Sobremesas leves</h3><p>Creme de maracujá, sorvete de manga, bolinhas de tâmara e mais.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sample" id="amostra">
+    <div class="wrap">
+      <p class="eyebrow">Veja como é por dentro</p>
+      <h2>Uma receita de amostra</h2>
+      <p class="lead">Todas as receitas seguem o mesmo formato: ingredientes, modo de preparo, tempo, rendimento e uma dica.</p>
+
+      <article class="recipe">
+        <header>
+          <small>Café da manhã · Receita 1</small>
+          <h3>Overnight oats de frutas vermelhas</h3>
+          <p class="meta">5 min + 8 h na geladeira · 1 porção</p>
+        </header>
+        <div class="body">
+          <h4>Ingredientes</h4>
+          <ul>
+            <li>4 colheres (sopa) de aveia em flocos</li>
+            <li>150 ml de leite (ou bebida vegetal)</li>
+            <li>2 colheres (sopa) de iogurte natural</li>
+            <li>1 colher (chá) de chia</li>
+            <li>1/2 xícara de frutas vermelhas</li>
+            <li>1 colher (chá) de mel (opcional)</li>
+          </ul>
+          <h4>Modo de preparo</h4>
+          <ol>
+            <li>Em um pote com tampa, misture a aveia, o leite, o iogurte e a chia.</li>
+            <li>Acrescente o mel, se quiser, e mexa bem.</li>
+            <li>Tampe e leve à geladeira por pelo menos 8 horas.</li>
+            <li>Na hora de servir, cubra com as frutas vermelhas.</li>
+          </ol>
+          <div class="tip"><b>Dica:</b> prepare três potes de uma vez. Eles duram até 3 dias na geladeira.</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="bonus">
+    <div class="wrap">
+      <p class="eyebrow">Bônus no mesmo arquivo</p>
+      <h2>Para organizar a semana</h2>
+      <ul class="bonus">
+        <li>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4423C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>
+          <div><b>Lista de compras base</b><span>Itens que se repetem nas receitas, para você marcar o que falta antes de ir ao mercado.</span></div>
+        </li>
+        <li>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4423C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>
+          <div><b>Planejamento semanal</b><span>Tabela para anotar café da manhã, almoço e jantar de cada dia.</span></div>
+        </li>
+        <li>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C4423C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+          <div><b>Tabela de substituições</b><span>Trocas simples quando falta um ingrediente em casa.</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="oferta" style="padding-top: 8px;">
+    <div class="wrap">
+      <div class="offer">
+        <p class="eyebrow">Oferta de lançamento</p>
+        <h2>50 Receitas Saudáveis</h2>
+        <div class="price"><small>R$</small>19,90</div>
+        <p class="once">pagamento único, sem mensalidade</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFD9B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>E-book em PDF com 50 receitas</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFD9B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Lista de compras e planejamento semanal</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFD9B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Tabela de substituições</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFD9B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Acesso imediato depois da confirmação</span></li>
+        </ul>
+        <a class="btn" href="#CHECKOUT_URL" data-checkout rel="noopener">Quero as 50 receitas</a>
+        <p class="pay">Pix, cartão ou boleto</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="wrap">
+      <div class="guarantee">
+        <div class="seal" aria-hidden="true">7<br><span style="font-size:.5rem;letter-spacing:.06em;font-family:'Nunito Sans',sans-serif;font-weight:800">DIAS</span></div>
+        <div>
+          <h3>Garantia de 7 dias</h3>
+          <p>Se o e-book não for para você, é só pedir o reembolso dentro de 7 dias após a compra, direto pela plataforma de pagamento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas">
+    <div class="wrap">
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2>Antes de comprar</h2>
+
+      <details>
+        <summary>Como recebo o e-book?</summary>
+        <p>Logo após a confirmação do pagamento você recebe o acesso por e-mail e baixa o PDF.</p>
+      </details>
+      <details>
+        <summary>Posso ler no celular?</summary>
+        <p>Pode. O arquivo em PDF abre no celular, no tablet e no computador, e você pode imprimir as páginas que quiser.</p>
+      </details>
+      <details>
+        <summary>As receitas são difíceis?</summary>
+        <p>Não. Os ingredientes são fáceis de encontrar e o passo a passo é simples, pensado para quem está começando na cozinha.</p>
+      </details>
+      <details>
+        <summary>O e-book traz calorias ou promete emagrecimento?</summary>
+        <p>Não. O material reúne receitas e dicas de organização. Para metas de peso ou necessidades específicas, procure um nutricionista.</p>
+      </details>
+      <details>
+        <summary>Tenho alergia ou restrição alimentar. Posso usar?</summary>
+        <p>O e-book traz trocas sugeridas, mas confira sempre os rótulos e consulte um profissional de saúde antes de adaptar a sua alimentação.</p>
+      </details>
+      <details>
+        <summary>Como funciona a garantia?</summary>
+        <p>Você tem 7 dias após a compra para pedir o reembolso, direto pela plataforma de pagamento.</p>
+      </details>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="wrap" style="text-align:center">
+      <h2>Escolha uma receita e comece hoje</h2>
+      <p class="lead">Pequenos passos repetidos no dia a dia fazem diferença na rotina.</p>
+      <div style="margin-top:22px; display:flex; justify-content:center">
+        <a class="btn solid" href="#CHECKOUT_URL" data-checkout rel="noopener">Quero as 50 receitas</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material informativo e educativo. Não substitui a orientação de médico, nutricionista ou outro profissional de saúde. O e-book não calcula calorias e não promete resultados específicos, que variam de pessoa para pessoa.</p>
+    <p>Este site não é afiliado ao Facebook, Instagram, TikTok ou Google.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <div class="row">
+    <div class="p"><b>R$ 19,90</b><span>pagamento único</span></div>
+    <a class="btn solid" href="#CHECKOUT_URL" data-checkout rel="noopener" tabindex="-1">Quero as 50 receitas</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Barra fixa de compra: aparece depois do topo e some perto da oferta
+  var bar = document.getElementById('sticky');
+  var hero = document.querySelector('.hero');
+  var offer = document.getElementById('oferta');
+  function update() {
+    var y = window.scrollY || 0;
+    var past = y > (hero.offsetHeight - 120);
+    var r = offer.getBoundingClientRect();
+    var onOffer = r.top < window.innerHeight * 0.7 && r.bottom > 0;
+    var show = past && !onOffer;
+    bar.classList.toggle('show', show);
+    bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+    bar.querySelector('a').tabIndex = show ? 0 : -1;
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+</body>
+</html>
